@@ -9,7 +9,7 @@ There is one file attached to the repository which act as a single file for the 
 A data analysis project exploring release patterns by year/quarter and genre, with an interactive Tableau dashboard and Excel cleaning steps.
 
 # Dataset used
-https://www.kaggle.com/datasets/jypenpen54534/steam-games-dataset-2021-2025-65k
+https://www.kaggle.com/datasets/greninja1729/one-piece-imdb-ratings-and-votes
 
 
 ## Tools Used
